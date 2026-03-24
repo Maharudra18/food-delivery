@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu - Foodie</title>
+
+    <!-- SAME CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- ICONS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+    <!-- JS -->
+    <script defer src="main.js"></script>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+   <nav class="navbar flex wrapper between">
+      <a href="index.html" class="logo"> foodie.</a>
+
+      <ul class="navlist flex gap-3">
+         <li><a href="index.html">Home</a></li>
+         <li><a href="menu.html">Menu</a></li>
+         <li><a href="services.html">Service</a></li>
+         <li><a href="about.html">About us</a></li>
+         <li><a href="contact.html">Contacts</a></li>
+      </ul>
+
+      <div class="desktop-action flex gap-2">
+         <a href="#" class="cart-icon">
+            <i class="fa-solid fa-bag-shopping"></i>
+            <span class="cart-valve">0</span>
+         </a>
+
+         <a href="login.html" class="btn" id="authBtn">Sign in</a>
+
+         <a href="#" class="hamburger">
+            <i class="fa-solid fa-bars"></i>
+         </a>
+      </div>
+   </nav>
+</header>
+
+<!-- MENU SECTION -->
+<section>
+   <div class="wrapper p-top">
+      <div class="text-center">
+         <h5>Our Menu</h5>
+         <h2>The Most Popular</h2>
+      </div>
+
+      <!-- PRODUCTS WILL COME HERE -->
+      <div class="card-list text-center flex mt-4 gap-2"></div>
+   </div>
+</section>
+
+<!-- CART (COPY SAME FROM INDEX) -->
+<div class="cart-tab">
+   <h3>Your Cart</h3>
+
+   <div class="cart-list"></div>
+
+   <div class="total-container">
+      <h4>Total</h4>
+      <h4 class="cart-total">$0.00</h4>
+   </div>
+
+   <div class="btn-container flex gap-2">
+      <a href="#" class="btn close-btn">close</a>
+      <a href="checkout.html" class="btn">check out</a>
+   </div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+</body>
+</html>

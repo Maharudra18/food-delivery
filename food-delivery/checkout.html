@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Checkout - Foodie</title>
+
+   <link rel="stylesheet" href="style.css">
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+   <script src="main.js"></script>
+</head>
+
+<body>
+
+   <!-- HEADER -->
+   <header>
+      <nav class="navbar flex wrapper between">
+         <a href="index.html" class="logo"> foodie.</a>
+      </nav>
+   </header>
+
+   <!-- CHECKOUT SECTION -->
+   <section>
+      <div class="wrapper p-top flex gap-4">
+
+         <!-- LEFT: DELIVERY DETAILS -->
+         <div class="content">
+            <h5>Checkout</h5>
+            <h2>Delivery Details</h2>
+
+            <form onsubmit="return goToPayment(event)">
+
+               <input type="text" placeholder="Full Name" required
+                  style="width:100%; padding:12px; margin-bottom:10px; border-radius:10px; border:1px solid #ccc;">
+
+               <input type="text" placeholder="Address" required
+                  style="width:100%; padding:12px; margin-bottom:10px; border-radius:10px; border:1px solid #ccc;">
+
+               <input type="text" placeholder="City" required
+                  style="width:100%; padding:12px; margin-bottom:10px; border-radius:10px; border:1px solid #ccc;">
+
+               <input type="text" placeholder="Pincode" required
+                  style="width:100%; padding:12px; margin-bottom:10px; border-radius:10px; border:1px solid #ccc;">
+
+               <input type="text" placeholder="Phone Number" required
+                  style="width:100%; padding:12px; margin-bottom:10px; border-radius:10px; border:1px solid #ccc;">
+
+               <button class="btn" style="width:100%;">Proceed to Payment</button>
+
+            </form>
+         </div>
+
+         <!-- RIGHT: ORDER SUMMARY -->
+         <div class="content">
+            <h3>Order Summary</h3>
+
+            <div id="summaryList" class="mt-4"></div>
+
+            <h3 class="mt-one-half">Total: <span id="totalAmount">$0.00</span></h3>
+         </div>
+
+      </div>
+   </section>
+
+
+</body>
+
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Register - Foodie</title>
+
+   <link rel="stylesheet" href="style.css">
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+   <script src="main.js"></script>
+</head>
+
+<body>
+
+   <header>
+      <nav class="navbar flex wrapper between">
+         <a href="index.html" class="logo"> foodie.</a>
+      </nav>
+   </header>
+
+   <section>
+      <div class="wrapper p-top flex between">
+
+         <div class="content">
+            <h5>Create Account</h5>
+            <h2>Register Now</h2>
+            <p class="para">Join us and enjoy delicious food delivery.</p>
+         </div>
+
+         <div class="content">
+
+            <form onsubmit="return registerUser(event)">
+
+               <input type="text" placeholder="Full Name" required
+                  style="width:100%; padding:12px; margin-bottom:12px; border-radius:10px; border:1px solid #ccc;">
+
+               <input type="email" placeholder="Email" required
+                  style="width:100%; padding:12px; margin-bottom:12px; border-radius:10px; border:1px solid #ccc;">
+
+               <input type="text" placeholder="Username" required
+                  style="width:100%; padding:12px; margin-bottom:12px; border-radius:10px; border:1px solid #ccc;">
+
+               <input type="password" placeholder="Password" required
+                  style="width:100%; padding:12px; margin-bottom:12px; border-radius:10px; border:1px solid #ccc;">
+
+               <button class="btn" style="width:100%;">Register</button>
+
+            </form>
+
+            <p class="mt-one-half">
+               Already have an account?
+               <a href="login.html">Login</a>
+            </p>
+
+         </div>
+
+      </div>
+   </section>
+
+</body>
+
+</html>

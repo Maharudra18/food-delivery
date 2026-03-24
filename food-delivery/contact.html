@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Foodie</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- ICON -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+    <!-- JS -->
+    <script defer src="main.js"></script>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+   <nav class="navbar flex wrapper between">
+      <a href="index.html" class="logo"> foodie.</a>
+
+      <ul class="navlist flex gap-3">
+         <li><a href="index.html">Home</a></li>
+         <li><a href="menu.html">Menu</a></li>
+         <li><a href="services.html">Service</a></li>
+         <li><a href="about.html">About us</a></li>
+         <li><a href="contact.html">Contacts</a></li>
+      </ul>
+
+      <div class="desktop-action flex gap-2">
+         <a href="#" class="cart-icon">
+            <i class="fa-solid fa-bag-shopping"></i>
+            <span class="cart-valve">0</span>
+         </a>
+
+         <a href="login.html" class="btn" id="authBtn">Sign in</a>
+
+         <a href="#" class="hamburger">
+            <i class="fa-solid fa-bars"></i>
+         </a>
+      </div>
+   </nav>
+</header>
+
+<!-- CONTACT SECTION -->
+<section>
+   <div class="wrapper p-top flex gap-4">
+
+      <!-- LEFT SIDE (INFO) -->
+      <div class="content">
+         <h5>Contact Us</h5>
+         <h2>Get In Touch</h2>
+
+         <p class="para">
+            Have questions or feedback? We’d love to hear from you. 
+            Reach out to us anytime!
+         </p>
+
+         <p class="para">
+            📍 Location: Bangalore, India <br>
+            📞 Phone: +91 9876543210 <br>
+            📧 Email: foodie@gmail.com
+         </p>
+
+         <div class="flex gap-2 mt-one-half">
+            <a href="#" class="social-icon"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" class="social-icon"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="social-icon"><i class="fa-brands fa-x-twitter"></i></a>
+         </div>
+      </div>
+
+      <!-- RIGHT SIDE (FORM) -->
+      <div class="content">
+         <h3>Send Message</h3>
+
+         <form class="mt-4">
+
+            <input type="text" placeholder="Your Name" required style="width:100%; padding:10px; margin-bottom:10px; border-radius:8px; border:1px solid #ccc;">
+
+            <input type="email" placeholder="Your Email" required style="width:100%; padding:10px; margin-bottom:10px; border-radius:8px; border:1px solid #ccc;">
+
+            <textarea placeholder="Your Message" rows="5" required style="width:100%; padding:10px; border-radius:8px; border:1px solid #ccc;"></textarea>
+
+            <br><br>
+
+            <button class="btn">Send Message</button>
+
+         </form>
+      </div>
+
+   </div>
+</section>
+
+</body>
+</html>
